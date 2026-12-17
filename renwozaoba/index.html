@@ -1,0 +1,950 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>任我糟_精酿糟卤风味酱料_任我糟品牌官方</title>
+<meta name="description" content="任我糟是专注精酿糟卤调味的老字号风味品牌，提供糟卤、糟料、糟香卤味酱料与餐饮定制方案，坚持手工糟制与零添加香精，服务家庭厨房与餐饮商家。">
+<meta name="keywords" content="任我糟,糟卤,糟料,糟香卤味,精酿糟卤,糟卤调味,任我糟品牌">
+<meta name="author" content="任我糟品牌">
+<meta property="og:title" content="任我糟｜精酿糟卤风味酱料品牌">
+<meta property="og:description" content="任我糟专注手工糟制工艺，糟卤、糟料与糟香卤味一体系列，家庭厨房与餐饮门店的风味之选。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231b4a45'/%3E%3Ctext x='32' y='43' font-size='34' text-anchor='middle' fill='%23e8b44a' font-family='serif'%3E糟%3C/text%3E%3C/svg%3E">
+<style>
+:root{
+  --ink:#12252b;
+  --ink-2:#2a444c;
+  --muted:#5d7378;
+  --brand:#1b4a45;
+  --brand-deep:#0f332f;
+  --accent:#c98a2b;
+  --accent-soft:#f2e3c6;
+  --bg:#f5f8f7;
+  --card:#ffffff;
+  --line:#d9e3e1;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(18,37,43,.09);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+::selection{background:#cfe6e1}
+
+/* 顶部 */
+.topbar{
+  position:sticky;top:0;z-index:60;
+  background:rgba(245,248,247,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{
+  max-width:var(--maxw);margin:0 auto;
+  display:flex;align-items:center;gap:1rem;
+  padding:.7rem 1.1rem;
+}
+.logo{
+  font-family:"Songti SC","STSong",serif;
+  font-size:1.45rem;font-weight:700;letter-spacing:.12em;
+  color:var(--brand);white-space:nowrap;
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo::before{
+  content:"";width:10px;height:26px;border-radius:5px;
+  background:linear-gradient(180deg,var(--accent),var(--brand));
+  display:inline-block;
+}
+.nav-links{
+  display:flex;gap:.15rem;margin-left:auto;flex-wrap:wrap;
+}
+.nav-links a{
+  padding:.45rem .75rem;border-radius:999px;font-size:.92rem;color:var(--ink-2);
+  transition:background .25s,color .25s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:#e2eeeb;color:var(--brand-deep)}
+.nav-links a.active{background:var(--brand);color:#fff}
+.nav-tools{display:flex;align-items:center;gap:.5rem}
+.search{
+  display:flex;align-items:center;gap:.35rem;
+  border:1px solid var(--line);border-radius:999px;
+  background:#fff;padding:.2rem .2rem .2rem .8rem;
+}
+.search input{
+  border:0;background:transparent;font-size:.88rem;width:9.5rem;padding:.35rem 0;
+  color:var(--ink);font-family:inherit;
+}
+.search input::placeholder{color:#93a5a8}
+.search button{
+  border:0;background:var(--brand);color:#fff;border-radius:999px;
+  padding:.32rem .8rem;font-size:.82rem;cursor:pointer;font-family:inherit;
+  transition:background .2s;
+}
+.search button:hover{background:var(--brand-deep)}
+.menu-btn{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  width:42px;height:38px;cursor:pointer;font-size:1.1rem;color:var(--brand);
+  line-height:1;
+}
+
+/* 通用 */
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 1.1rem}
+section{padding:4.2rem 0}
+.section-head{margin-bottom:2rem;max-width:760px}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.22em;
+  color:var(--accent);font-weight:700;margin-bottom:.5rem;
+}
+h1,h2,h3{font-family:"Songti SC","STSong",serif;line-height:1.35;margin:0 0 .6rem;color:var(--brand-deep)}
+h2{font-size:1.85rem;letter-spacing:.02em}
+h3{font-size:1.15rem}
+p{margin:0 0 1rem;color:var(--ink-2)}
+.lead{font-size:1.06rem;color:var(--muted)}
+
+/* Hero */
+.hero{
+  background:
+    radial-gradient(1000px 460px at 82% -12%,rgba(201,138,43,.22),transparent 60%),
+    linear-gradient(150deg,#123f3a 0%,#1b4a45 45%,#22605a 100%);
+  color:#eaf3f1;padding:4.6rem 0 3.6rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% 55%;
+  height:70vw;background:radial-gradient(circle,rgba(233,180,74,.18),transparent 62%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.6rem;align-items:center;position:relative;z-index:1}
+.hero h1{
+  color:#fff;font-size:clamp(2rem,4.6vw,3rem);letter-spacing:.04em;margin-bottom:1rem;
+}
+.hero h1 span{color:#f0c46a}
+.hero p{color:#cfe0dc;font-size:1.03rem;max-width:34rem}
+.hero .tagline{color:#f0c46a;letter-spacing:.28em;font-size:.8rem;margin-bottom:.9rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.72rem 1.5rem;border-radius:999px;font-size:.93rem;font-weight:600;
+  border:1px solid transparent;cursor:pointer;font-family:inherit;
+  transition:transform .2s,background .2s,color .2s,border-color .2s;
+}
+.btn-primary{background:var(--accent);color:#241503}
+.btn-primary:hover{background:#e0a63f;transform:translateY(-2px)}
+.btn-ghost{border-color:rgba(240,196,106,.6);color:#f0c46a;background:transparent}
+.btn-ghost:hover{background:rgba(240,196,106,.14);transform:translateY(-2px)}
+.hero-figure{
+  border-radius:22px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.35);
+  border:1px solid rgba(240,196,106,.25);
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.4rem;
+  border-top:1px solid rgba(240,196,106,.22);padding-top:1.4rem;
+}
+.hero-stats strong{display:block;font-size:1.5rem;color:#f0c46a;font-family:"Songti SC",serif}
+.hero-stats span{font-size:.82rem;color:#b8d0cb}
+
+/* 卡片通用 */
+.grid{display:grid;gap:1.3rem}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:0 2px 0 rgba(18,37,43,.02);
+  transition:transform .28s cubic-bezier(.2,.7,.3,1),box-shadow .28s,border-color .28s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#b9d2cd}
+.card h3{margin-bottom:.5rem}
+.card p{font-size:.94rem;margin-bottom:.7rem}
+.card .meta{font-size:.8rem;color:var(--muted);letter-spacing:.06em}
+.badge{
+  display:inline-block;font-size:.72rem;padding:.12rem .6rem;border-radius:999px;
+  background:var(--accent-soft);color:#7a5210;font-weight:600;margin-bottom:.7rem;
+}
+
+/* 关于 */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.about-figure{border-radius:20px;overflow:hidden;box-shadow:var(--shadow)}
+.about-figure img{aspect-ratio:5/4;object-fit:cover;width:100%}
+.facts{list-style:none;padding:0;margin:1.4rem 0 0;display:grid;grid-template-columns:repeat(2,1fr);gap:.8rem}
+.facts li{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.85rem 1rem;
+  font-size:.9rem;color:var(--ink-2);
+}
+.facts li b{display:block;color:var(--brand);font-family:"Songti SC",serif;font-size:1.02rem}
+.facts li b::before{content:"◆ ";color:var(--accent);font-size:.7rem}
+
+/* 产品筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.42rem 1.05rem;font-size:.88rem;color:var(--ink-2);cursor:pointer;
+  font-family:inherit;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.product{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .28s,box-shadow .28s,border-color .28s;
+}
+.product:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#b9d2cd}
+.product img{aspect-ratio:16/11;object-fit:cover;width:100%}
+.product-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1}
+.product-body h3{font-size:1.05rem;margin-bottom:.35rem}
+.product-body p{font-size:.9rem;color:var(--muted);flex:1}
+.price-row{display:flex;align-items:center;justify-content:space-between;margin-top:.7rem;gap:.6rem}
+.price{color:var(--accent);font-weight:700;font-size:1rem;font-family:"Songti SC",serif}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.3rem .85rem;font-size:.8rem;cursor:pointer;font-family:inherit;
+  color:var(--ink-2);transition:all .2s;
+}
+.mini-btn:hover{border-color:var(--accent);color:#8a5c11}
+.mini-btn.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.empty-tip{
+  grid-column:1/-1;text-align:center;color:var(--muted);font-size:.95rem;
+  padding:2.2rem;border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+
+/* 工艺步骤 */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:s}
+.step{
+  position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.7rem 1.3rem 1.3rem;transition:transform .26s,box-shadow .26s;
+}
+.step:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.step::before{
+  counter-increment:s;content:"0" counter(s);
+  position:absolute;top:-14px;left:1.1rem;
+  background:var(--brand);color:#f0c46a;font-family:"Songti SC",serif;
+  font-size:.95rem;padding:.1rem .62rem;border-radius:8px;letter-spacing:.05em;
+}
+.step h3{font-size:1rem;margin-bottom:.4rem}
+.step p{font-size:.88rem;color:var(--muted);margin:0}
+
+/* 资讯 */
+.feature{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:1.8rem;
+  background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;
+}
+.feature img{aspect-ratio:16/10;object-fit:cover;width:100%;height:100%}
+.feature-body{padding:1.8rem 1.8rem 1.6rem}
+.feature-body h3{font-size:1.3rem}
+.actions-row{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.1rem;align-items:center}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.4rem 1rem;font-size:.85rem;color:var(--ink-2);cursor:pointer;font-family:inherit;
+  transition:all .2s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand)}
+.icon-btn.liked{background:#fdeae3;border-color:#e8b9a4;color:#b3502c}
+.icon-btn.saved{background:#e6f1de;border-color:#b6d3a1;color:#3f6b28}
+
+/* 专栏/问答 */
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.75rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;cursor:pointer;
+  padding:1.05rem 1.2rem;font-size:.98rem;font-weight:600;color:var(--brand-deep);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  font-family:inherit;transition:background .2s;
+}
+.faq-q:hover{background:#f1f7f5}
+.faq-q::after{content:"+";font-size:1.25rem;color:var(--accent);line-height:1;transition:transform .25s}
+.faq-item.open .faq-q::after{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0 1.2rem}
+.faq-a p{font-size:.92rem;color:var(--muted);padding-bottom:1.05rem;margin:0}
+.faq-item.open .faq-a{max-height:340px}
+
+/* 人群 */
+.who{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.who-card{
+  border-radius:var(--radius);padding:1.5rem;color:#eaf3f1;
+  background:linear-gradient(150deg,#1b4a45,#2a6b63);
+  transition:transform .26s,box-shadow .26s;
+}
+.who-card:nth-child(2){background:linear-gradient(150deg,#7a5210,#b3852f)}
+.who-card:nth-child(3){background:linear-gradient(150deg,#26414a,#3d6570)}
+.who-card:hover{transform:translateY(-5px);box-shadow:0 14px 34px rgba(18,37,43,.22)}
+.who-card h3{color:#fff;font-size:1.1rem}
+.who-card p{color:rgba(255,255,255,.82);font-size:.92rem;margin:0}
+
+/* CTA */
+.cta{
+  background:linear-gradient(135deg,#0f332f,#1f5b55 60%,#2b6f66);
+  border-radius:24px;padding:3rem 2rem;text-align:center;color:#eaf3f1;position:relative;overflow:hidden;
+}
+.cta h2{color:#fff}
+.cta p{color:#c2dad6;max-width:38rem;margin:0 auto 1.6rem}
+.cta-actions{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap}
+
+/* 页脚 */
+footer{background:#12252b;color:#a9c0bf;padding:3.2rem 0 1.6rem;margin-top:0}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:1.8rem}
+.foot-grid h4{color:#e6f0ee;font-family:"Songti SC",serif;font-size:1rem;margin:0 0 .8rem;letter-spacing:.06em}
+.foot-grid ul{list-style:none;padding:0;margin:0}
+.foot-grid li{font-size:.88rem;margin-bottom:.5rem;color:#9db4b3}
+.foot-grid a:hover{color:#f0c46a}
+.foot-brand .logo{color:#f0c46a}
+.foot-brand p{font-size:.88rem;color:#9db4b3;margin-top:.6rem;max-width:22rem}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.08);margin-top:2.2rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:#7d9b9a;
+}
+
+/* 回到顶部 & Toast */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.3rem;z-index:70;
+  width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#f0c46a;font-size:1.15rem;box-shadow:0 8px 22px rgba(18,37,43,.3);
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#12252b;color:#eaf3f1;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;z-index:90;opacity:0;pointer-events:none;transition:all .3s;
+  box-shadow:0 10px 26px rgba(0,0,0,.28);max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  h2{font-size:1.6rem}
+  .g4{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero{padding:3.2rem 0 2.6rem}
+  .feature{grid-template-columns:1fr}
+  .feature img{aspect-ratio:16/8}
+}
+@media (max-width:768px){
+  body{font-size:.97rem}
+  section{padding:2.8rem 0}
+  .nav{padding:.6rem .85rem;flex-wrap:wrap}
+  .menu-btn{display:inline-block}
+  .nav-tools{margin-left:auto;order:2}
+  .nav-links{
+    order:3;width:100%;display:none;flex-direction:column;
+    background:#fff;border:1px solid var(--line);border-radius:14px;
+    padding:.5rem;margin-top:.6rem;gap:.15rem;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.6rem .8rem;border-radius:10px}
+  .search input{width:6.5rem}
+  .g2,.g3,.g4,.who{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .about-grid{grid-template-columns:1fr}
+  .facts{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr;gap:.7rem}
+  .hero-stats strong{font-size:1.25rem}
+  .feature-body{padding:1.3rem}
+  .foot-grid{grid-template-columns:1fr}
+  .cta{padding:2.2rem 1.2rem;border-radius:18px}
+  h2{font-size:1.42rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <nav class="nav" aria-label="主导航">
+    <a class="logo" href="#top" aria-label="任我糟 品牌首页">任我糟</a>
+
+    <div class="nav-tools">
+      <form class="search" role="search" onsubmit="return false;">
+        <label for="siteSearch" class="sr-only" style="position:absolute;left:-9999px">站内搜索</label>
+        <input id="siteSearch" type="search" placeholder="搜索糟卤产品" autocomplete="off">
+        <button type="submit" id="searchBtn">搜索</button>
+      </form>
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">☰</button>
+    </div>
+
+    <div class="nav-links" id="navLinks">
+      <a href="#brand">品牌故事</a>
+      <a href="#series">风味系列</a>
+      <a href="#craft">糟制工艺</a>
+      <a href="#news">风味资讯</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">联系合作</a>
+    </div>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="tagline">手工糟制 · 一键成味</p>
+        <h1>任我糟，把一坛老糟香搬进<span>你的厨房</span></h1>
+        <p>任我糟专注精酿糟卤与糟料调配，选用酒糟、陈皮、桂皮与十余味香辛料慢火浸出，做成开瓶即用的糟卤与糟香卤味酱料。无需复杂工序，泡、淋、拌、烧，都能还原那一口清鲜带甜的江南糟香。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#series">浏览风味系列</a>
+          <a class="btn btn-ghost" href="#craft">了解糟制工艺</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12 年</strong><span>糟卤配方打磨</span></div>
+          <div><strong>28 款</strong><span>在售糟味产品</span></div>
+          <div><strong>3100+</strong><span>餐饮门店在用</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1000&q=80" alt="任我糟糟卤浸泡的糟味冷盘，瓷碗中摆放整齐的糟香卤味" loading="eager" width="1000" height="750">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 品牌故事 -->
+  <section id="brand">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">BRAND STORY</span>
+        <h2>任我糟：一坛糟卤，三季守候</h2>
+        <p class="lead">任我糟起步于江南一家只做糟味的小铺，最忙的夜里，师傅要守着糟坛翻拌三次。我们把这份耐心做成了标准化的糟卤与糟料，让家庭厨房也能拥有稳定可靠的老糟香。</p>
+      </div>
+      <div class="about-grid">
+        <div>
+          <p>糟味的灵魂在于"糟"本身。任我糟选用酒糟与糯米酒糟按比例混合，配以陈皮、桂皮、丁香、花椒、生姜与冰糖，经低温浸提与静置熟成，让酒香先扬后收、香辛味道彼此压住又不抢戏。成品糟卤清亮微黄，入口清鲜、回甘带甜，不靠香精凑味。</p>
+          <p>在家庭厨房里，任我糟糟卤是一支"省事的高手"。提前一晚把毛豆、鸡爪、鸭舌或藕片泡进糟卤，冷藏一夜即成冷盘；也有人在炒香食材后直接淋入糟卤收汁，做成糟烧，热气里透出酒香，特别适合秋冬餐桌。</p>
+          <p>面向餐饮客户，任我糟提供 5 升、10 升装糟卤与定制糟料包，并配备应用菜谱拆解与出餐节奏建议，帮助门店把一道糟味凉菜做得稳定、可复制、有辨识度。</p>
+          <ul class="facts">
+            <li><b>无香精添加</b>风味全部来自酒糟与香辛料</li>
+            <li><b>低温浸提</b>保留酒糟清甜与香气层次</li>
+            <li><b>批次留样</b>每批糟卤可追溯至浸提时间</li>
+            <li><b>厨房友好</b>开瓶即用，无需二次调配</li>
+          </ul>
+        </div>
+        <figure class="about-figure">
+          <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80" alt="任我糟传统糟卤制作所需的香辛料与酿造酒糟在木桌上摆放" loading="lazy" width="900" height="720">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 风味系列 -->
+  <section id="series">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FLAVOR SERIES</span>
+        <h2>任我糟风味系列：从糟卤到糟香卤味</h2>
+        <p class="lead">按用途分成冷浸糟卤、热炒糟烧、卤味酱料与礼盒四条线。点击标签筛选，快速找到适合你家餐桌的那一款。</p>
+      </div>
+
+      <div class="filter-bar" id="filterBar" role="tablist" aria-label="产品分类筛选">
+        <button class="chip active" data-cat="all" role="tab" aria-selected="true">全部</button>
+        <button class="chip" data-cat="lu" role="tab" aria-selected="false">冷浸糟卤</button>
+        <button class="chip" data-cat="shao" role="tab" aria-selected="false">热炒糟烧</button>
+        <button class="chip" data-cat="sauce" role="tab" aria-selected="false">卤味酱料</button>
+        <button class="chip" data-cat="gift" role="tab" aria-selected="false">礼盒装</button>
+      </div>
+
+      <div class="grid g3" id="productGrid">
+        <article class="product" data-cat="lu" data-name="经典冷浸糟卤">
+          <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=800&q=80" alt="任我糟经典冷浸糟卤浸泡的糟毛豆与糟藕片冷盘" loading="lazy" width="800" height="550">
+          <div class="product-body">
+            <h3>经典冷浸糟卤</h3>
+            <p>500 毫升家庭装。清亮微黄，酒香柔和，适合毛豆、鸡爪、鸭舌、藕片等冷浸食材，冷藏 6 小时即可入味。</p>
+            <div class="price-row"><span class="price">￥29.9</span><button class="mini-btn save-btn">☆ 收藏</button></div>
+          </div>
+        </article>
+
+        <article class="product" data-cat="lu" data-name="陈年厚糟卤">
+          <img src="https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?auto=format&fit=crop&w=800&q=80" alt="任我糟陈年厚糟卤调制的糟香海鲜拼盘" loading="lazy" width="800" height="550">
+          <div class="product-body">
+            <h3>陈年厚糟卤</h3>
+            <p>熟成 90 天的浓调版本，酒香更沉，咸鲜更足。适合海鲜、带壳类食材与需要重口糟香的宴客冷盘。</p>
+            <div class="price-row"><span class="price">￥42.0</span><button class="mini-btn save-btn">☆ 收藏</button></div>
+          </div>
+        </article>
+
+        <article class="product" data-cat="shao" data-name="糟烧专用调味汁">
+          <img src="https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=800&q=80" alt="任我糟糟烧专用调味汁烧制的糟香鸡块热菜" loading="lazy" width="800" height="550">
+          <div class="product-body">
+            <h3>糟烧专用调味汁</h3>
+            <p>耐高温配比，收汁不苦、香气不散。热锅下食材炒香后淋入，用于糟烧鸡块、糟烧鱼头、糟香笋段。</p>
+            <div class="price-row"><span class="price">￥33.5</span><button class="mini-btn save-btn">☆ 收藏</button></div>
+          </div>
+        </article>
+
+        <article class="product" data-cat="sauce" data-name="糟香卤味酱">
+          <img src="https://images.unsplash.com/photo-1609501676725-7186f017a4b7?auto=format&fit=crop&w=800&q=80" alt="任我糟糟香卤味酱拌制的卤味拼盘" loading="lazy" width="800" height="550">
+          <div class="product-body">
+            <h3>糟香卤味酱</h3>
+            <p>浓稠挂汁型酱料，糟卤打底、卤香收口。可直接拌卤味、调凉面，或作为熟食二次上香的点睛之笔。</p>
+            <div class="price-row"><span class="price">￥38.0</span><button class="mini-btn save-btn">☆ 收藏</button></div>
+          </div>
+        </article>
+
+        <article class="product" data-cat="sauce" data-name="糟卤风味盐焗糟料">
+          <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=800&q=80" alt="任我糟糟卤风味盐焗糟料覆盖的烤制鸡腿" loading="lazy" width="800" height="550">
+          <div class="product-body">
+            <h3>糟卤风味盐焗糟料</h3>
+            <p>干料包形态，与海盐、蛋清同用。糟香渗进骨肉，适合鸡腿、鸭腿、五花肉的低温慢烤与砂锅盐焗。</p>
+            <div class="price-row"><span class="price">￥26.0</span><button class="mini-btn save-btn">☆ 收藏</button></div>
+          </div>
+        </article>
+
+        <article class="product" data-cat="gift" data-name="任我糟四季糟味礼盒">
+          <img src="https://images.unsplash.com/photo-1559620192-032c4bc4674e?auto=format&fit=crop&w=800&q=80" alt="任我糟四季糟味礼盒内四瓶糟卤与糟料整齐陈列" loading="lazy" width="800" height="550">
+          <div class="product-body">
+            <h3>任我糟四季糟味礼盒</h3>
+            <p>冷浸糟卤、陈年厚糟卤、糟烧汁与糟香卤味酱各一瓶，附四季糟味菜谱卡，适合节礼与餐饮试用。</p>
+            <div class="price-row"><span class="price">￥128.0</span><button class="mini-btn save-btn">☆ 收藏</button></div>
+          </div>
+        </article>
+
+        <div class="empty-tip" id="emptyTip" hidden>没有找到匹配的任我糟产品，试试其他关键词或切换分类。</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 糟制工艺 -->
+  <section id="craft">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">CRAFT</span>
+        <h2>四道工序，做出一坛任我糟</h2>
+        <p class="lead">糟卤不是把酒倒进去就完事。任我糟把过程拆成四步，每一步都有明确的时间与温度，风味才不会跑偏。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>选糟</h3>
+          <p>只用当季糯米酒糟，闻之清甜、捏之绵软，无酸败气味。酒糟批次逐桶闻香，不合格一律退回。</p>
+        </div>
+        <div class="step">
+          <h3>配伍</h3>
+          <p>陈皮提香、桂皮定骨、丁香点尾，冰糖与盐定甜咸底座。香辛料当日现配现称，不接受预制混合粉。</p>
+        </div>
+        <div class="step">
+          <h3>低温浸提</h3>
+          <p>恒温静置浸提 72 小时，中途分批翻拌，让酒糟汁液充分析出，香气不因高温而转生或发闷。</p>
+        </div>
+        <div class="step">
+          <h3>过滤熟成</h3>
+          <p>细目过滤后静置熟成，再灌装杀菌。每批留样，记录浸提时间、香气与咸度表现，形成风味档案。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 风味资讯 -->
+  <section id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FLAVOR JOURNAL</span>
+        <h2>风味资讯：糟卤怎么用更出彩</h2>
+        <p class="lead">整理任我糟厨房实验室与门店回访中的实用经验，帮你在家做出能上桌的糟味菜。</p>
+      </div>
+
+      <article class="feature">
+        <img src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?auto=format&fit=crop&w=1100&q=80" alt="任我糟糟卤冷浸菜与冰镇饮品的夏日餐桌场景" loading="lazy" width="1100" height="690">
+        <div class="feature-body">
+          <span class="badge">厨房实验室</span>
+          <h3>糟卤冷浸的三个时间点，别一泡就是一整天</h3>
+          <p>毛豆与藕片这类含水量高的蔬菜，冷藏 4—6 小时就够了，泡过夜会发软发咸；鸡爪、鸭舌等带筋部位建议 8—10 小时，中途翻动一次让咸度均匀；海鲜与带壳贝类只需 40 分钟到 1 小时，时间过长会把鲜甜压掉。任我糟冷浸糟卤的酒香比较柔和，正常用量不必额外加水，若一次浸泡量大，可按 3 比 1 兑凉开水稀释。</p>
+          <p>想让糟味更有层次，可在糟卤中加入少量姜片、青花椒与一小段干辣椒，先把香辛走向打出来，再放食材。冷浸完成后捞出沥干，另取少量糟卤加熟油调一个薄淋汁，上桌再淋一遍，香气会明显立起来。</p>
+          <div class="actions-row">
+            <button class="icon-btn like-btn" id="likeBtn" aria-pressed="false">♡ 点赞 <span id="likeCount">126</span></button>
+            <button class="icon-btn save-btn" id="featureSave">☆ 收藏</button>
+            <button class="icon-btn" id="copyBtn">⧉ 复制链接</button>
+            <button class="icon-btn" id="shareBtn">↗ 分享</button>
+          </div>
+        </div>
+      </article>
+
+      <div class="grid g3" style="margin-top:1.3rem">
+        <article class="card">
+          <span class="meta">2026 年 11 月 · 门店回访</span>
+          <h3>凉菜档口的糟味，卖的是一个"鲜"字</h3>
+          <p>回访中不少凉菜档口反馈，糟味产品的复购点不在"重口"，而在入口后的清鲜与回甘。使用任我糟陈年厚糟卤的档口，通常把糟味与卤味分柜陈列，前者偏清爽、后者偏浓香，客人点单时更容易做出区分，组合出去的客单价也更稳。</p>
+        </article>
+        <article class="card">
+          <span class="meta">2026 年 10 月 · 搭配建议</span>
+          <h3>糟烧汁配什么食材最不容易翻车</h3>
+          <p>家庭糟烧最容易做的是鸡块与鱼头。鸡块先煎定型再淋糟烧专用调味汁，收汁阶段开中火，糟香不会被蒸掉；鱼头则需要先把姜蒜爆香、汤汁略宽，再下糟烧汁轻推，避免久煮产生苦尾。笋段与白萝卜属于"吃汁"型食材，做糟烧尤其出彩。</p>
+        </article>
+        <article class="card">
+          <span class="meta">2026 年 9 月 · 原料观察</span>
+          <h3>一只好糟坛，闻起来应该像什么</h3>
+          <p>正常的酿造酒糟气味清甜带酸，像刚蒸熟又放凉的米饭混着淡淡酒意；如果闻到刺鼻酸味、土层味或明显酒精呛辣，多半是酒糟存放不当。任我糟坚持逐桶闻香验收，也建议家庭用户在选择糟卤时，先看配料表是否干净，再闻开瓶后的第一口香气。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 适用人群 -->
+  <section>
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FOR WHOM</span>
+        <h2>谁在用任我糟</h2>
+        <p class="lead">从一人食的深夜厨房，到日均三百单的连锁档口，糟味都有一席之地。</p>
+      </div>
+      <div class="who">
+        <div class="who-card">
+          <h3>家庭厨房</h3>
+          <p>没时间熬老卤、又想吃一口清鲜糟味。任我糟开瓶即用，泡一晚就是一道冷盘，周末备菜也能几分钟搞定。</p>
+        </div>
+        <div class="who-card">
+          <h3>凉菜与卤味档口</h3>
+          <p>需要稳定的口味与可复制的出餐节奏。大规格糟卤配合标准浸泡时长表，换人不换味，出品速度可控。</p>
+        </div>
+        <div class="who-card">
+          <h3>地方菜与融合餐饮</h3>
+          <p>想把糟香做进创意菜。任我糟提供糟烧汁、糟香卤味酱与配比建议，助推糟味从凉菜走进热菜主菜。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于任我糟与糟卤的常见问题</h2>
+        <p class="lead">开瓶前、开瓶后、以及餐饮采购，最常被问到的几件事。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">任我糟糟卤需要稀释吗？</button>
+          <div class="faq-a"><p>冷浸场景下一般不需要稀释，直接淹没食材即可；若一次浸泡的食材较多、担心成品偏咸，可按三比一兑入凉开水，香气仍在。热炒糟烧场景请使用糟烧专用调味汁，不要用冷浸糟卤替代，两者耐热与咸度配比不同。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">糟卤可以重复使用吗？</button>
+          <div class="faq-a"><p>不建议反复使用。食材在浸泡过程中会析出水分与油脂，糟卤的咸度与香气都会变化，重复使用容易导致串味与风味失衡。为保持稳定口感，每批食材使用新糟卤，剩余糟卤可用于调淋汁，并在当日用完。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">开瓶后如何保存？</button>
+          <div class="faq-a"><p>未开瓶置于阴凉避光处即可，避免阳光直射与高温环境。开瓶后建议冷藏并在两周内使用完毕，若长时间不用，可分成小份冷冻，解冻后用于热炒糟烧场景。每次取用请使用干净无水的器具。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">餐饮采购有起订量与定制服务吗？</button>
+          <div class="faq-a"><p>任我糟面向餐饮客户提供五升、十升装糟卤，主要城市支持周配。糟料包与糟香卤味酱可做咸度、香气强度的定制调整，需提前沟通配方方向与试味安排，确认后再批量生产。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">糟味冷盘在夏季如何保证出品安全？</button>
+          <div class="faq-a"><p>关键在整个链条都保持低温：食材熟制后迅速冰镇再入糟卤，糟卤提前冷藏，浸泡全程置于零至四摄氏度环境；出品时从浸泡中取出、沥干、单独装盘，避免与其他菜品接触。建议门店按批次记录入糟时间与出品时间。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta">
+        <h2>让一坛好糟卤，成为你的招牌味道</h2>
+        <p>家庭用户可在主流电商与生鲜平台搜索"任我糟"购买；餐饮与渠道合作可提交需求，我们会在两个工作日内给出配比建议与样品方案。</p>
+        <div class="cta-actions">
+          <button class="btn btn-primary" id="ctaOrder">获取合作方案</button>
+          <button class="btn btn-ghost" id="ctaCopy">复制品牌链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="logo">任我糟</div>
+        <p>任我糟，专注精酿糟卤与传统糟料工艺。用一支开瓶即用的糟卤，让糟香回到日常餐桌。</p>
+      </div>
+      <div>
+        <h4>产品系列</h4>
+        <ul>
+          <li><a href="#series">经典冷浸糟卤</a></li>
+          <li><a href="#series">陈年厚糟卤</a></li>
+          <li><a href="#series">糟烧专用调味汁</a></li>
+          <li><a href="#series">糟香卤味酱</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>品牌内容</h4>
+        <ul>
+          <li><a href="#brand">品牌故事</a></li>
+          <li><a href="#craft">糟制工艺</a></li>
+          <li><a href="#news">风味资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与合作</h4>
+        <ul>
+          <li>餐饮采购：0755-0000 0000</li>
+          <li>邮箱：hello@renwozao.example</li>
+          <li>样品申请：工作日 9:00—18:00</li>
+          <li>地址：深圳市南山区糟香路 8 号</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 任我糟品牌 保留所有权利。本站内容为品牌介绍与风味科普参考。</span>
+      <span>任我糟 · 精酿糟卤 · 糟料 · 糟香卤味</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var menuBtn = document.getElementById('menuBtn');
+  var navLinks = document.getElementById('navLinks');
+  menuBtn.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 高亮当前导航 */
+  var sections = ['brand','series','craft','news','faq','contact'];
+  var navAnchors = Array.prototype.slice.call(navLinks.querySelectorAll('a'));
+  if('IntersectionObserver' in window){
+    var ob = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navAnchors.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el) ob.observe(el);
+    });
+  }
+
+  /* 搜索过滤 */
+  var searchInput = document.getElementById('siteSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var products = Array.prototype.slice.call(document.querySelectorAll('#productGrid .product'));
+  var emptyTip = document.getElementById('emptyTip');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#filterBar .chip'));
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    products.forEach(function(p){
+      var cat = p.getAttribute('data-cat');
+      var text = (p.innerText || p.textContent || '').toLowerCase() + ' ' + (p.getAttribute('data-name')||'').toLowerCase();
+      var catOk = (currentCat === 'all') || (cat === currentCat);
+      var kwOk = (!kw) || text.indexOf(kw) > -1;
+      var show = catOk && kwOk;
+      p.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.hidden = visible !== 0;
+  }
+  function doSearch(){
+    applyFilter();
+    if((searchInput.value||'').trim()){
+      toast('已为你在任我糟风味系列中筛选：' + searchInput.value.trim());
+    }
+    var grid = document.getElementById('productGrid');
+    if(grid) grid.scrollIntoView({behavior:'smooth', block:'start'});
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 标签筛选 */
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-selected','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-selected','true');
+      currentCat = chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+
+  /* 收藏状态切换（产品卡） */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      if(btn.classList.contains('icon-btn')){
+        btn.classList.toggle('saved', on);
+        btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      }else{
+        btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      }
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      toast(on ? '已加入任我糟收藏清单' : '已取消收藏');
+    });
+  });
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var baseLikes = 126;
+  likeBtn.addEventListener('click', function(){
+    var liked = likeBtn.getAttribute('aria-pressed') === 'true';
+    likeBtn.setAttribute('aria-pressed', liked ? 'false' : 'true');
+    likeBtn.classList.toggle('liked', !liked);
+    likeCount.textContent = liked ? baseLikes : baseLikes + 1;
+    toast(liked ? '已取消点赞' : '感谢你的点赞，糟味情报收到');
+  });
+
+  /* 收藏（资讯） */
+  var featureSave = document.getElementById('featureSave');
+  featureSave.addEventListener('click', function(){
+    var on = featureSave.classList.toggle('saved');
+    featureSave.textContent = on ? '★ 已收藏' : '☆ 收藏';
+    toast(on ? '已收藏这篇文章' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  function copyLink(msg){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast(msg); }, function(){ toast(msg); });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); }catch(err){}
+      document.body.removeChild(ta);
+      toast(msg);
+    }
+  }
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    copyLink('链接已复制，可分享给爱吃糟味的伙伴');
+  });
+  document.getElementById('ctaCopy').addEventListener('click', function(){
+    copyLink('任我糟品牌链接已复制');
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title:'任我糟｜精酿糟卤风味酱料', text:'糟卤冷浸时间点的实用经验', url:location.href})
+        .catch(function(){});
+    }else{
+      toast('请复制页面链接，分享给同样爱糟味的朋友');
+    }
+  });
+
+  /* PPT/合作入口 */
+  document.getElementById('ctaOrder').addEventListener('click', function(){
+    toast('合作需求已记录，任我糟顾问将于两个工作日内联系');
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('#faqList .faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Brand",
+      "name": "任我糟",
+      "alternateName": "任我糟精酿糟卤",
+      "slogan": "手工糟制 · 一键成味",
+      "description": "任我糟专注精酿糟卤与糟料调配，提供糟卤、糟烧汁、糟香卤味酱与礼盒系列，服务家庭厨房与餐饮门店。",
+      "url": "https://www.renwozao.example/",
+      "logo": "https://www.renwozao.example/logo.png"
+    },
+    {
+      "@type": "WebSite",
+      "name": "任我糟品牌官方网站",
+      "url": "https://www.renwozao.example/",
+      "inLanguage": "zh-CN",
+      "description": "任我糟品牌官网，介绍精酿糟卤工艺、风味系列与糟味应用经验。",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://www.renwozao.example/?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "任我糟糟卤需要稀释吗？",
+          "acceptedAnswer": {"@type": "Answer", "text": "冷浸场景下一般不需要稀释，直接淹没食材即可；若一次浸泡量大可按三比一兑凉开水。热炒糟烧请使用糟烧专用调味汁。"}
+        },
+        {
+          "@type": "Question",
+          "name": "糟卤可以重复使用吗？",
+          "acceptedAnswer": {"@type": "Answer", "text": "不建议反复使用，食材浸泡会析出水分与油脂，导致咸度与香气变化，建议每批食材使用新糟卤。"}
+        },
+        {
+          "@type": "Question",
+          "name": "开瓶后如何保存任我糟糟卤？",
+          "acceptedAnswer": {"@type": "Answer", "text": "开瓶后建议冷藏并在两周内使用完毕，取用请使用干净无水的器具。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
