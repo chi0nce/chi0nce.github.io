@@ -1,0 +1,715 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>54免费电影在线看_高清影视免费观看平台_54电影网在线资源</title>
+<meta name="description" content="54免费电影在线看平台，提供高清电影、热播剧集、经典影片的免费在线观看服务，片库丰富、播放流畅、多端适配，随时随地畅享观影时光。">
+<meta name="keywords" content="54免费电影在线看,高清影视免费观看,54电影网在线资源">
+<link rel="canonical" href="https://www.example.com/">
+<style>
+:root{
+  --brand:#0f4c81;
+  --brand-2:#1f7a8c;
+  --accent:#e8a33d;
+  --ink:#1c2530;
+  --muted:#5c6b7a;
+  --line:#dfe6ee;
+  --bg:#f4f7fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(15,76,129,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.container{width:92%;max-width:1180px;margin:0 auto}
+.section{padding:64px 0}
+.section-head{text-align:center;margin-bottom:40px}
+.section-head h2{font-size:clamp(1.5rem,3vw,2.1rem);color:var(--brand);letter-spacing:.5px}
+.section-head p{color:var(--muted);margin-top:10px;font-size:.97rem}
+.btn{
+  display:inline-block;padding:12px 26px;border-radius:999px;
+  background:var(--brand);color:#fff;font-weight:600;letter-spacing:.5px;
+  border:none;cursor:pointer;transition:transform .25s,box-shadow .25s,background .25s;
+  font-size:.95rem;
+}
+.btn:hover{background:var(--brand-2);transform:translateY(-2px);box-shadow:0 8px 20px rgba(15,76,129,.28)}
+.btn:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.btn.ghost{background:transparent;color:var(--brand);border:1.5px solid var(--brand)}
+.btn.ghost:hover{background:var(--brand);color:#fff}
+
+/* header */
+header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:16px;padding:14px 0;
+}
+.logo{display:flex;align-items:center;gap:10px;font-size:1.18rem;font-weight:800;color:var(--brand)}
+.logo .mark{
+  width:38px;height:38px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;letter-spacing:-.5px;
+}
+.nav-links{display:flex;gap:6px;align-items:center}
+.nav-links a{
+  padding:8px 14px;border-radius:999px;font-size:.93rem;color:var(--ink);
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--bg);color:var(--brand)}
+.nav-links a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.nav-actions{display:flex;gap:10px;align-items:center}
+.menu-btn{
+  display:none;background:var(--bg);border:1px solid var(--line);border-radius:10px;
+  width:42px;height:42px;font-size:1.2rem;cursor:pointer;color:var(--brand);
+}
+.mobile-panel{display:none;padding:8px 0 16px}
+.mobile-panel a{display:block;padding:11px 14px;border-radius:10px;font-size:.95rem}
+.mobile-panel a:hover{background:var(--bg);color:var(--brand)}
+@media(max-width:860px){
+  .nav-links{display:none}
+  .menu-btn{display:block}
+  .mobile-panel.open{display:block}
+}
+
+/* hero */
+.hero{
+  background:linear-gradient(135deg,#0f4c81 0%,#1f7a8c 60%,#2a9d8f 100%);
+  color:#fff;padding:78px 0 70px;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;width:520px;height:520px;border-radius:50%;
+  background:rgba(255,255,255,.07);right:-160px;top:-180px;
+}
+.hero-inner{display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.7rem,4vw,2.7rem);line-height:1.3;margin-bottom:18px;letter-spacing:1px}
+.hero h1 em{color:var(--accent);font-style:normal}
+.hero p{font-size:1.02rem;opacity:.95;max-width:560px;margin-bottom:26px}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap}
+.hero-cta .btn{background:#fff;color:var(--brand)}
+.hero-cta .btn:hover{background:var(--accent);color:#fff}
+.hero-cta .btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.65)}
+.hero-cta .btn.ghost:hover{background:#fff;color:var(--brand)}
+.hero-art{position:relative}
+.hero-art img{border-radius:18px;box-shadow:0 24px 50px rgba(0,0,0,.3)}
+.hero-badge{
+  position:absolute;left:-14px;bottom:22px;background:#fff;color:var(--brand);
+  padding:10px 18px;border-radius:12px;font-weight:700;font-size:.85rem;
+  box-shadow:0 12px 26px rgba(0,0,0,.2);
+}
+@media(max-width:860px){
+  .hero-inner{grid-template-columns:1fr}
+  .hero-art{order:-1}
+}
+
+/* stats */
+.stats{background:#fff;border-bottom:1px solid var(--line)}
+.stat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding:34px 0;text-align:center}
+.stat-grid .num{font-size:1.6rem;font-weight:800;color:var(--brand)}
+.stat-grid .lbl{font-size:.86rem;color:var(--muted)}
+@media(max-width:640px){.stat-grid{grid-template-columns:repeat(2,1fr)}}
+
+/* movie cards */
+.filter-bar{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-bottom:32px}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  padding:8px 18px;border-radius:999px;cursor:pointer;font-size:.9rem;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.movie-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+@media(max-width:960px){.movie-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.movie-grid{grid-template-columns:1fr}}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  box-shadow:0 4px 14px rgba(28,37,48,.07);
+  transition:transform .28s,box-shadow .28s;display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.card .thumb{position:relative;aspect-ratio:16/9;overflow:hidden;background:#dbe4ee}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .thumb img{transform:scale(1.06)}
+.card .tag{
+  position:absolute;top:12px;left:12px;background:rgba(15,76,129,.9);color:#fff;
+  font-size:.75rem;padding:4px 10px;border-radius:999px;
+}
+.card .body{padding:18px 20px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card h3{font-size:1.06rem;color:var(--ink)}
+.card .desc{font-size:.88rem;color:var(--muted);flex:1}
+.card .meta{display:flex;justify-content:space-between;align-items:center;font-size:.8rem;color:var(--muted);border-top:1px dashed var(--line);padding-top:12px}
+.like-btn{
+  background:var(--bg);border:1px solid var(--line);border-radius:999px;
+  padding:5px 12px;font-size:.8rem;color:var(--muted);cursor:pointer;transition:all .2s;
+}
+.like-btn:hover{border-color:var(--brand);color:var(--brand)}
+.like-btn.liked{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* features */
+.feature-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+@media(max-width:960px){.feature-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.feature-grid{grid-template-columns:1fr}}
+.feature{
+  background:#fff;border-radius:var(--radius);padding:28px 24px;
+  border:1px solid var(--line);transition:transform .25s,border-color .25s;
+}
+.feature:hover{transform:translateY(-4px);border-color:var(--brand)}
+.feature .ico{
+  width:46px;height:46px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,rgba(15,76,129,.12),rgba(31,122,140,.16));
+  font-size:1.26rem;margin-bottom:16px;
+}
+.feature h3{font-size:1.02rem;margin-bottom:8px;color:var(--brand)}
+.feature p{font-size:.88rem;color:var(--muted)}
+
+/* news */
+.news-layout{display:grid;grid-template-columns:1.4fr 1fr;gap:34px;align-items:start}
+@media(max-width:900px){.news-layout{grid-template-columns:1fr}}
+.news-main{background:#fff;border-radius:var(--radius);padding:28px;box-shadow:0 4px 14px rgba(28,37,48,.06)}
+.news-main h3{font-size:1.2rem;color:var(--brand);margin-bottom:14px}
+.news-main p{font-size:.93rem;color:var(--muted);margin-bottom:12px}
+.news-list{display:flex;flex-direction:column;gap:14px}
+.news-item{
+  background:#fff;border-radius:12px;padding:16px 18px;border:1px solid var(--line);
+  transition:border-color .2s,transform .2s;
+}
+.news-item:hover{border-color:var(--brand);transform:translateX(4px)}
+.news-item time{font-size:.76rem;color:var(--accent);font-weight:700}
+.news-item h4{font-size:.95rem;margin:6px 0 4px}
+.news-item p{font-size:.85rem;color:var(--muted)}
+
+/* faq */
+.faq-list{max-width:840px;margin:0 auto;display:flex;flex-direction:column;gap:14px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:18px 22px;
+  font-size:.98rem;font-weight:600;color:var(--ink);cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:12px;
+}
+.faq-q:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.faq-q .sign{color:var(--brand);font-size:1.2rem;transition:transform .3s}
+.faq-item.open .sign{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 22px}
+.faq-item.open .faq-a{max-height:300px;padding-bottom:18px}
+.faq-a p{font-size:.9rem;color:var(--muted)}
+
+/* cta band */
+.band{
+  background:linear-gradient(120deg,var(--brand),var(--brand-2));
+  color:#fff;border-radius:20px;padding:48px 36px;text-align:center;
+}
+.band h2{font-size:clamp(1.35rem,3vw,1.9rem);margin-bottom:12px}
+.band p{opacity:.92;margin-bottom:24px;font-size:.96rem}
+.band .btn{background:#fff;color:var(--brand)}
+.band .btn:hover{background:var(--accent);color:#fff}
+
+/* footer */
+footer{background:#122a3d;color:#c7d6e2;padding:56px 0 26px;margin-top:30px}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:34px}
+@media(max-width:760px){.foot-grid{grid-template-columns:1fr}}
+footer h4{color:#fff;font-size:1rem;margin-bottom:14px}
+footer p,footer li{font-size:.86rem;line-height:2}
+footer a:hover{color:var(--accent)}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:32px;padding-top:18px;text-align:center;font-size:.8rem;color:#8fa4b5}
+
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:12px 22px;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:all .3s;z-index:99;
+  box-shadow:0 10px 24px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:22px;bottom:26px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+  display:none;place-items:center;box-shadow:0 8px 20px rgba(15,76,129,.35);z-index:60;
+}
+.to-top.show{display:grid}
+.to-top:hover{background:var(--brand-2)}
+.to-top:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header>
+  <div class="container nav">
+    <a class="logo" href="#top" aria-label="54免费电影在线看首页">
+      <span class="mark">54</span>
+      <span>54免费电影在线看</span>
+    </a>
+    <nav class="nav-links" aria-label="主导航">
+      <a href="#about">平台介绍</a>
+      <a href="#movies">热门片库</a>
+      <a href="#features">观影体验</a>
+      <a href="#news">影视资讯</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+    <div class="nav-actions">
+      <a class="btn" href="#movies">立即观看</a>
+      <button class="menu-btn" id="menuBtn" aria-label="展开导航菜单" aria-expanded="false">☰</button>
+    </div>
+  </div>
+  <div class="container mobile-panel" id="mobilePanel">
+    <a href="#about">平台介绍</a>
+    <a href="#movies">热门片库</a>
+    <a href="#features">观影体验</a>
+    <a href="#news">影视资讯</a>
+    <a href="#faq">常见问题</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-label="平台首页概览">
+    <div class="container hero-inner">
+      <div>
+        <h1>54免费电影在线看，把<em>影院级体验</em>装进口袋</h1>
+        <p>54免费电影在线看汇聚电影、剧集、纪录片与经典佳片，高清画质、秒开播放、多端同步。无需繁琐步骤，打开网页即可进入属于你的私人放映厅。</p>
+        <div class="hero-cta">
+          <a class="btn" href="#movies">进入片库</a>
+          <a class="btn ghost" href="#about">了解平台</a>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="54免费电影在线看平台影院大屏观影场景" loading="eager">
+        <span class="hero-badge">高清 · 免费 · 流畅</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="stats" aria-label="平台数据概览">
+    <div class="container stat-grid">
+      <div><div class="num">12,800+</div><div class="lbl">在线影片储备</div></div>
+      <div><div class="num">36</div><div class="lbl">覆盖题材类型</div></div>
+      <div><div class="num">99.2%</div><div class="lbl">播放流畅率</div></div>
+      <div><div class="num">7×24</div><div class="lbl">不间断服务</div></div>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-head">
+        <h2>关于54免费电影在线看</h2>
+        <p>一个专注于免费高清影视内容的在线观影平台</p>
+      </div>
+      <div class="news-layout">
+        <article class="news-main">
+          <h3>让每一次打开网页，都是一场好电影</h3>
+          <p>54免费电影在线看以“轻量、高清、免费”为核心，围绕用户真实的观影习惯构建内容体系。平台将电影、剧集、纪录片、动画短片等资源分类整理，配合清晰的标签导航和题材筛选，帮助观众在最短时间内找到想看的内容，而不是在冗长的列表中反复翻页。</p>
+          <p>在播放体验上，平台采用自适应码流技术，根据当前网络状况自动匹配清晰度，弱网环境下优先保证连续播放，网络良好时自动提升到高清画质。页面本身也做了轻量化处理，首屏加载迅速，即便在移动网络下也能顺畅进入片库。</p>
+          <p>我们相信，好的观影平台不需要复杂的操作。没有冗长的注册流程，没有层层跳转的页面，54免费电影在线看把注意力重新放回内容本身，让观众用最简单的方式，抵达一部值得观看的好作品。</p>
+        </article>
+        <div class="news-list">
+          <div class="news-item">
+            <time>2026-11-28</time>
+            <h4>片库结构再优化</h4>
+            <p>新增多维题材标签，科幻、悬疑、家庭等分类检索更精准。</p>
+          </div>
+          <div class="news-item">
+            <time>2026-11-19</time>
+            <h4>移动端播放器升级</h4>
+            <p>手势调节音量与进度，小屏观看体验进一步提升。</p>
+          </div>
+          <div class="news-item">
+            <time>2026-11-06</time>
+            <h4>经典修复专区上线</h4>
+            <p>多部影史经典完成高清修复，画质与音轨同步提升。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="movies" style="background:#fff">
+    <div class="container">
+      <div class="section-head">
+        <h2>热门片库精选</h2>
+        <p>按题材筛选，快速找到今晚想看的那一部</p>
+      </div>
+      <div class="filter-bar" id="filterBar" role="group" aria-label="影片题材筛选">
+        <button class="chip active" data-cat="all">全部</button>
+        <button class="chip" data-cat="sci">科幻</button>
+        <button class="chip" data-cat="suspense">悬疑</button>
+        <button class="chip" data-cat="family">家庭</button>
+        <button class="chip" data-cat="doc">纪录</button>
+      </div>
+      <div class="movie-grid" id="movieGrid">
+
+        <article class="card" data-cat="sci">
+          <div class="thumb">
+            <span class="tag">科幻</span>
+            <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=700&q=70" alt="54免费电影在线看科幻题材影片星际航程画面" loading="lazy">
+          </div>
+          <div class="body">
+            <h3>星际航程：回声</h3>
+            <p class="desc">一支深空探测队在陌生星域收到来自未来的信号，归途与真相只能二选一。</p>
+            <div class="meta">
+              <span>2026 · 高清</span>
+              <button class="like-btn" data-like="66">♡ 收藏 66</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="suspense">
+          <div class="thumb">
+            <span class="tag">悬疑</span>
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=70" alt="54免费电影在线看悬疑题材影片雨夜谜案场景" loading="lazy">
+          </div>
+          <div class="body">
+            <h3>雨夜谜案</h3>
+            <p class="desc">连续七天的暴雨，一桩被反复改写的旧案，所有线索都指向同一个雨夜。</p>
+            <div class="meta">
+              <span>2025 · 高清</span>
+              <button class="like-btn" data-like="52">♡ 收藏 52</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="family">
+          <div class="thumb">
+            <span class="tag">家庭</span>
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=700&q=70" alt="54免费电影在线看家庭题材影片温馨客厅观影画面" loading="lazy">
+          </div>
+          <div class="body">
+            <h3>老街的夏天</h3>
+            <p class="desc">三代人守着一条即将改造的老街，用一个夏天重新理解了彼此的选择。</p>
+            <div class="meta">
+              <span>2025 · 高清</span>
+              <button class="like-btn" data-like="41">♡ 收藏 41</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="doc">
+          <div class="thumb">
+            <span class="tag">纪录</span>
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=700&q=70" alt="54免费电影在线看纪录片栏目自然山谷远景画面" loading="lazy">
+          </div>
+          <div class="body">
+            <h3>山河纪事</h3>
+            <p class="desc">沿着河流的走向记录四季更替，看自然与人类如何在土地上共处。</p>
+            <div class="meta">
+              <span>2026 · 高清</span>
+              <button class="like-btn" data-like="38">♡ 收藏 38</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="sci">
+          <div class="thumb">
+            <span class="tag">科幻</span>
+            <img src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=700&q=70" alt="54免费电影在线看科幻分类宇宙星云视觉画面" loading="lazy">
+          </div>
+          <div class="body">
+            <h3>第二轨道</h3>
+            <p class="desc">城市上空的第二轨道开始运行时，地面上的时间却出现了细小的错位。</p>
+            <div class="meta">
+              <span>2026 · 高清</span>
+              <button class="like-btn" data-like="47">♡ 收藏 47</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="suspense">
+          <div class="thumb">
+            <span class="tag">悬疑</span>
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=700&q=70" alt="54免费电影在线看悬疑影片放映厅光影画面" loading="lazy">
+          </div>
+          <div class="body">
+            <h3>第七排观众</h3>
+            <p class="desc">老影院最后一场放映，第七排那位观众的身份始终没有人能说清。</p>
+            <div class="meta">
+              <span>2025 · 高清</span>
+              <button class="like-btn" data-like="35">♡ 收藏 35</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="features">
+    <div class="container">
+      <div class="section-head">
+        <h2>54免费电影在线看的观影体验</h2>
+        <p>从打开到播放，每一步都为流畅而设计</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature">
+          <div class="ico" aria-hidden="true">⚡</div>
+          <h3>秒开播放</h3>
+          <p>轻量化页面与预加载策略结合，点击即进入播放状态，减少等待时间。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">🎬</div>
+          <h3>高清画质</h3>
+          <p>自适应码流自动匹配清晰度，网络良好时呈现细腻高清画面。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">📱</div>
+          <h3>多端适配</h3>
+          <p>手机、平板、桌面浏览器均可访问，同一账号跨设备继续观看。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">🗂</div>
+          <h3>精准分类</h3>
+          <p>题材、年份、地区多维标签体系，让查找影片的过程更高效。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="news" style="background:#fff">
+    <div class="container">
+      <div class="section-head">
+        <h2>影视资讯与内容解析</h2>
+        <p>片单推荐、观影观察与平台动态</p>
+      </div>
+      <div class="news-layout">
+        <div class="news-main">
+          <h3>本期片单观察：小成本影片为何越来越受欢迎</h3>
+          <p>近期片库中，几部制作规模不大的现实题材影片播放量持续走高。它们没有宏大的场面，却用扎实的叙事和贴近生活的人物关系打动观众。54免费电影在线看的数据显示，这类影片的完播率比平均水平高出约两成，观众更愿意为“有共鸣”的故事停留。</p>
+          <p>从题材分布看，科幻与悬疑依然是点播主力，但家庭、成长类内容在周末时段的占比明显上升。这与观众的使用场景高度相关：工作日夜晚偏向节奏紧凑的类型片，周末则更愿意选择可以全家一起观看的作品。</p>
+          <p>为此，平台在片库页面增加了场景化推荐标签，把“适合独自观看”“适合家庭共赏”“适合通勤短时观看”等维度纳入筛选，让片库不再只是数量堆叠，而是一个真正可用的选片工具。</p>
+        </div>
+        <div class="news-list">
+          <div class="news-item">
+            <time>2026-12-01</time>
+            <h4>冬季片单上线</h4>
+            <p>精选温暖治愈题材影片，陪你度过整个冬天的夜晚。</p>
+          </div>
+          <div class="news-item">
+            <time>2026-11-24</time>
+            <h4>纪录片专区扩充</h4>
+            <p>自然、人文、城市观察三类纪录片新增数十部高清资源。</p>
+          </div>
+          <div class="news-item">
+            <time>2026-11-15</time>
+            <h4>播放记录跨端同步</h4>
+            <p>看到一半切换设备，进度自动接续，不再需要重新寻找。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <h2>常见问题</h2>
+        <p>关于54免费电影在线看，你可能想了解这些</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            观看影片需要注册账号吗？
+            <span class="sign">+</span>
+          </button>
+          <div class="faq-a"><p>浏览与观看片库内容无需注册，打开网页即可直接进入播放页面。注册账号后可以使用收藏、播放记录同步等个性化功能。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            播放卡顿可以怎么处理？
+            <span class="sign">+</span>
+          </button>
+          <div class="faq-a"><p>播放器会自动根据网络情况调整清晰度。若仍出现卡顿，可尝试切换网络环境，或在播放设置中手动选择较低清晰度以保证连贯播放。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            片库多久更新一次？
+            <span class="sign">+</span>
+          </button>
+          <div class="faq-a"><p>片库保持持续更新节奏，每两周会补充一批新上线影片与修复后的经典作品，并在资讯栏目发布更新说明。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            在手机上观看体验如何？
+            <span class="sign">+</span>
+          </button>
+          <div class="faq-a"><p>页面针对移动端做了专门适配，支持手势调节音量与进度，竖屏浏览片库、横屏全屏播放，两者切换自然流畅。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            收藏的影片会保存吗？
+            <span class="sign">+</span>
+          </button>
+          <div class="faq-a"><p>收藏状态保存在当前浏览器中，登录账号后可以同步到其他设备，随时在个人片单中找回想看的影片。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="band">
+        <h2>今晚，就打开一部好电影</h2>
+        <p>54免费电影在线看，高清片库随时待命，把时间留给故事本身。</p>
+        <a class="btn" href="#movies">马上选片</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h4>54免费电影在线看</h4>
+        <p>专注免费高清影视内容的在线观影平台，片库覆盖电影、剧集、纪录片等多种类型，为观众提供轻量、流畅、舒适的观看体验。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">平台介绍</a></li>
+          <li><a href="#movies">热门片库</a></li>
+          <li><a href="#features">观影体验</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容分类</h4>
+        <ul>
+          <li>科幻电影在线观看</li>
+          <li>悬疑影片高清推荐</li>
+          <li>家庭题材温暖片单</li>
+          <li>自然人文纪录片专区</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      © 2026 54免费电影在线看 · 本站内容仅用于影视资讯展示与观影体验交流
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var menuBtn = document.getElementById('menuBtn');
+  var panel = document.getElementById('mobilePanel');
+  menuBtn.addEventListener('click', function(){
+    var open = panel.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuBtn.textContent = open ? '✕' : '☰';
+  });
+  panel.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      panel.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+      menuBtn.textContent = '☰';
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 题材筛选 */
+  var chips = document.querySelectorAll('#filterBar .chip');
+  var cards = document.querySelectorAll('#movieGrid .card');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var cat = chip.getAttribute('data-cat');
+      var count = 0;
+      cards.forEach(function(card){
+        var show = (cat === 'all') || (card.getAttribute('data-cat') === cat);
+        card.style.display = show ? 'flex' : 'none';
+        if(show) count++;
+      });
+      showToast('已筛选出 ' + count + ' 部影片');
+    });
+  });
+
+  /* 收藏点赞状态切换 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-like'), 10);
+      var liked = btn.classList.toggle('liked');
+      if(liked){
+        btn.textContent = '♥ 已收藏 ' + (base + 1);
+        showToast('已加入收藏，可在个人片单查看');
+      }else{
+        btn.textContent = '♡ 收藏 ' + base;
+        showToast('已取消收藏');
+      }
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "54免费电影在线看",
+  "alternateName": "54电影网在线资源",
+  "url": "https://www.example.com/",
+  "description": "54免费电影在线看平台，提供高清电影、热播剧集、经典影片的免费在线观看服务，片库丰富、播放流畅、多端适配。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "54免费电影在线看"
+  }
+}
+</script>
+
+</body>
+</html>
